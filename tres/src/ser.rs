@@ -12,7 +12,7 @@ where
     {
         match self {
             Tres::Absent => Err(serde::ser::Error::custom(
-                "cannot serialize Tres::Absent; use #[serde(skip_serializing_if = \"Tres::is_absent\")] on struct fields",
+                "cannot serialize Tres::Absent; use #[serde(skip_serializing_if = \"tres::Tres::is_absent\")] on struct fields",
             )),
             Tres::Null => serializer.serialize_none(),
             Tres::Value(value) => value.serialize(serializer),

@@ -14,3 +14,5 @@ impl<T> Tres<T> {
         matches!(self, Tres::Absent)
     }
 }
+
+pub use tres_macros::tres_object;
