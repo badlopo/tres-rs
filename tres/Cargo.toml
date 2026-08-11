@@ -1,6 +1,6 @@
 [package]
 name = "tres"
-version = "0.0.1"
+version = "0.0.2"
 edition = "2024"
 
 [dependencies]
@@ -8,3 +8,8 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
 tres_macros = { path = "../tres-macros" }
+
+[dependencies.validator]
+default-features = false
+optional = true
+version = "0.21"
